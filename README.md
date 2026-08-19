@@ -1,4 +1,5 @@
 # 🎯 Close_Call — Fuzzy String Matching & Near-Duplicate Detection
+![CI](https://github.com/realMNohgee/Close_Call/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **"How close is close?"** A zero-dependency CLI that scores string similarity with Levenshtein edit distance, Jaccard n-gram overlap, and a weighted combined signal — then ranks and groups near-duplicates. Pure Python standard library. No pip installs, no third-party imports.
 
